@@ -1,0 +1,1 @@
+# This is a project to use an ESP32 and an NFC reader to power on my computer when the reader detects my phone
